@@ -97,6 +97,7 @@ listed in the repository marketplace (`.claude-plugin/marketplace.json`).
 | `oss-compliance-audit` | Audits an open source project (repo, website, shipped binaries, channels) for GDPR/ePrivacy, legal notice, consumer law, trademarks, licenses and notices, security policy, CRA and platform rules, then fixes what the user approves. |
 | `tdd` | Guides test-driven development with a red-green-refactor loop and behavior-focused tests. |
 | `tutor` | Explains codebase architecture, technological choices (ADRs), mathematical equations, and algorithms, teaches concepts with interactive quizzes, and exports/synchronizes explored knowledge to a Notion workspace. |
+| `ub-mode` | Applies Robert C. Martin's make-it-work-then-right loop, with CRAP and duplication gates run by a bundled script on the files a branch changed. |
 | `write-a-rule` | Helps create or edit `.agents/rules/*.md` files with YAML frontmatter, scoped globs, and concise project-specific guidance. |
 | `write-a-skill` | Helps create new skills with the expected structure, metadata, and supporting files. |
 
